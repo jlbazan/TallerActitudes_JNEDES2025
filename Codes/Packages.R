@@ -1,0 +1,7 @@
+install.packages("rstudioapi")
+install.packages("foreign")
+install.packages("psych")
+install.packages("ltm")
+install.packages("stat")
+install.packages("readxl")
+install.packages("mirt")
